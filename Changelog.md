@@ -1,6 +1,6 @@
 Changelog of Wayback Machine Site Uploader: 
 
-## V0.0.1 
+## V0.1.0 
 ### Changes/Patches 
 Changes: 
  - First Initial Program created and ready for stable use 
